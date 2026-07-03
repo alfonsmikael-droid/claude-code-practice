@@ -8,4 +8,4 @@ A tiny word-counting utility, used as a sandbox for practicing pull requests.
 python wordcount.py path/to/file.txt
 ```
 
-The script will recieve a file path and print the number of words it contains.
+The script will receive a file path and print the number of words it contains.
